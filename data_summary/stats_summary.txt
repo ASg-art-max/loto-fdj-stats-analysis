@@ -1,0 +1,35 @@
+=== ANALYSE STATISTIQUE DU LOTO FDJ (1976-2026) ===
+
+Nombre total de tirages analyses : 7636
+Nombre de tirages avec numero chance (depuis 2008) : 2778
+
+--- TOP 10 NUMEROS LES PLUS SORTIS (BOULES PRINCIPALES) ---
+Numero 16 : 825 fois (10.80% des tirages)
+Numero 13 : 822 fois (10.76% des tirages)
+Numero 36 : 821 fois (10.75% des tirages)
+Numero 34 : 821 fois (10.75% des tirages)
+Numero 49 : 818 fois (10.71% des tirages)
+Numero 38 : 814 fois (10.66% des tirages)
+Numero 15 : 812 fois (10.63% des tirages)
+Numero 7 : 803 fois (10.52% des tirages)
+Numero 27 : 803 fois (10.52% des tirages)
+Numero 20 : 802 fois (10.50% des tirages)
+
+--- TOP 5 NUMEROS CHANCE LES PLUS SORTIS ---
+Numero Chance 7 : 305 fois (10.98% des tirages)
+Numero Chance 1 : 292 fois (10.51% des tirages)
+Numero Chance 5 : 292 fois (10.51% des tirages)
+Numero Chance 9 : 283 fois (10.19% des tirages)
+Numero Chance 4 : 280 fois (10.08% des tirages)
+
+--- 10 NUMEROS LES MOINS SORTIS (BOULES PRINCIPALES) ---
+Numero 18 : 742 fois (9.72% des tirages)
+Numero 17 : 744 fois (9.74% des tirages)
+Numero 21 : 745 fois (9.76% des tirages)
+Numero 2 : 746 fois (9.77% des tirages)
+Numero 33 : 746 fois (9.77% des tirages)
+Numero 11 : 749 fois (9.81% des tirages)
+Numero 25 : 750 fois (9.82% des tirages)
+Numero 47 : 751 fois (9.83% des tirages)
+Numero 14 : 752 fois (9.85% des tirages)
+Numero 8 : 753 fois (9.86% des tirages)

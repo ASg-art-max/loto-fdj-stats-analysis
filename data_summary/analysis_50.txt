@@ -1,0 +1,26 @@
+=== ANALYSE DES 50 DERNIERS TIRAGES ===
+
+Numéros les plus fréquents (>14% d'apparition) :
+Numéro 30 : 11 fois
+Numéro 31 : 10 fois
+Numéro 41 : 9 fois
+Numéro 48 : 8 fois
+Numéro 23 : 8 fois
+Numéro 29 : 7 fois
+Numéro 25 : 7 fois
+Numéro 18 : 7 fois
+Numéro 38 : 7 fois
+Numéro 19 : 7 fois
+Numéro 17 : 7 fois
+Numéro 3 : 7 fois
+
+Numéros Chance les plus fréquents :
+Chance 3 : 9 fois
+Chance 5 : 8 fois
+Chance 7 : 6 fois
+
+--- SELECTION OPTIMISEE (Structure 3P-2I / 3H-2B) ---
+Paires disponibles : [30, 48, 18, 38]
+Impairs disponibles : [31, 41, 23, 29, 25, 19, 17, 3]
+Hauts disponibles : [30, 31, 41, 48, 29, 25, 38]
+Bas disponibles : [23, 18, 19, 17, 3]

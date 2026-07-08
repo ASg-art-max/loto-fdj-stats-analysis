@@ -1,0 +1,17 @@
+=== ANALYSE DE LA REPARTITION DES COMBINAISONS ===
+
+--- REPARTITION PAIRS (P) / IMPAIRS (I) ---
+Configuration 3P-2I : 32.96%
+Configuration 2P-3I : 32.41%
+Configuration 1P-4I : 16.03%
+Configuration 4P-1I : 13.72%
+Configuration 0P-5I : 2.68%
+Configuration 5P-0I : 2.19%
+
+--- REPARTITION HAUTS (H >= 25) / BAS (B < 25) ---
+Configuration 3H-2B : 32.71%
+Configuration 2H-3B : 32.31%
+Configuration 4H-1B : 16.06%
+Configuration 1H-4B : 13.79%
+Configuration 5H-0B : 2.97%
+Configuration 0H-5B : 2.16%
